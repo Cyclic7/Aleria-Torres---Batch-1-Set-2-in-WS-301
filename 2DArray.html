@@ -1,0 +1,92 @@
+<script>
+// Step 1
+// First Array 
+let countries = [
+    "Philippines",
+    "Japan",
+    "Korea",
+    "China",
+    "USA",
+    "Canada",
+    "UK",
+    "Germany",
+    "France",
+    "Italy"
+];
+// Retrieving the first country
+console.log(countries[0]);
+
+// Retrieving the last country
+console.log(countries[countries.length - 1]);
+
+// Removing 3 elements using splice
+countries.splice((countries.length-1 / 2) - 2, 3)
+console.log(countries);
+
+// 2D Array
+let countries1 = [
+    ["Bohol", "Cebu", "Makati"],
+    ["California", "Texas", "New York"],
+    ["Alberta", "Ontario", "Manitoba"],
+    ["Japan", "Oman", "Zimbabwe"],
+    ["Ireland", "Qatar", "India"]
+];
+
+console.log(countries1[0][0]);
+
+
+let lastCountry = countries1[countries1.length - 1][countries1[countries1.length - 1].length - 1];
+console.log(lastCountry);
+
+for (let i=0; i < countries1.length; i++) {
+    for (let j=0; j < countries1[i].length; j++) {
+        console.log(`Country ${i + 1}, Set ${i + 1}: ${countries1[i][j]}`);
+    }
+}
+
+countries1[1].splice(1,1);
+console.log(countries1);
+
+// Step 2
+let numbers = [2,4,6,8,10];
+numbers[0] = 100;
+numbers[numbers.length-1] = 500;
+
+for (let i=0; i < numbers.length; i++) {
+    console.log(`Number ${i+1}: ${numbers[i] * numbers[i]}`);
+}
+
+console.log(numbers);
+
+// Step 3
+let animals = ["dog", "cat", "mouse", "bird"];
+
+// Using splice to insert fox hehe
+animals.splice(2,0,"fox")
+
+// Removing the last element using splice
+animals.splice(animals.length-1,1);
+
+// Creating a subarray of the middle 2 elements
+let middleAnimals = animals.slice(1,3);
+console.log(middleAnimals);
+
+// Merging eagle and owl using concat()
+let birds = ["eagle", "owl"];
+let newAnimals = animals.concat(birds);
+console.log(newAnimals);
+
+// Checks if fox exist and printing it's index
+let foxIndex = newAnimals.indexOf("fox");
+if (foxIndex !== -1) {
+    console.log(`Fox exists at index: ${foxIndex}`);
+} else {
+    console.log("Fox does not exist in the array.");
+}
+for (let i=0; i < animals.length; i++) {
+    console.log(`Animal ${i+1}: ${animals[i]}`);
+}
+
+
+
+</script>
